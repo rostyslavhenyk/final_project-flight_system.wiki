@@ -1,4 +1,4 @@
-Persona: Lauren Miller
+# # Persona: Lauren Miller
 
 Context & Role
 Frequent flight-goer, travels often for work and so books flights often to different places, needs the reservations to be timely. Has quite a short temper and low tolerance for mistakes considering her flights are time sensitive.
@@ -72,3 +72,74 @@ As an airline employee without much technological knowledge I can easily check f
 Acceptance Criteria 2
 Given that a customer asks to see their reservation, I can find their reservation using their details or reservation number.
 Given that a customer wants to cancel the reservation, I can cancel it on the web app and it will send them a notification of the cancellation.
+
+
+Persona: John Smith
+Context & Role
+A student who travels internationally for university, and wants to use flight points he accumulated to exchange for benefits. He is a new user and is unfamiliar with the function, so he is worried about the possibility of failed transactions with flight points.
+Pain Points
+The transactions using points aren’t recognised or may not be transparent enough. Can’t see account balance and what the items are for
+
+Goals & Success
+1.	Able to check number of points
+2.	Able to browse all items to be exchanged with points (exchangeable ones + overall)
+3.	Able to see new point balance after exchanging
+4.	Able to see receipts or some sort of proof of the point exchanging item
+5.	Shows the items with clear description (e.g where is a lounge and what facilities are in there)
+
+Constraints & Non-Goals
+Constraints
+•	Unsure how the system works and what the items are about
+•	New user
+•	Reliability concern
+Non-goals
+•	Doesn’t want to be led elsewhere
+•	Doesn’t want to browse for other offers other than his flight points offers
+•	Want everything precise and easy to understand
+
+User story
+As a student who constantly flies for studies, I can exchange flight points into gift items so that no errors would occur
+
+Acceptance Criteria
+•	I can see the offers and their descriptions clearly.
+•	I can see my points balance and what items I can redeem
+•	I can have proof of exchange so that the offers I redeemed will take effect
+
+
+Persona: Sarah Jenkins
+
+Context & Role
+A freelance photographer who travels with expensive gear. She needs to book specific seats for extra legroom and purchase additional baggage protection/allowance. As a frequent traveller but first-time user of this specific airline’s interface, she is anxious about her equipment being mishandled or her seat being reassigned without notice.
+
+Pain Points
+•	Hidden fees for baggage that only appear at the final checkout stage.
+•	The seat map doesn't clearly show which seats have under-seat storage or extra legroom.
+•	Lack of confirmation that "Fragile" handling has been successfully added to the booking.
+
+Goals & Success
+1.	Able to select a specific seat and see its exact features (legroom, window alignment).
+2.	Able to add "Extra/Fragile Baggage" and see the cost breakdown immediately.
+3.	Able to see the total price update in real-time as add-ons are selected.
+4.	Able to receive a digital "Equipment Handling" tag or receipt as proof of purchase.
+5.	Clear visual indicators of which seats are available vs. occupied to avoid confusion.
+
+Constraints & Non-Goals
+Constraints
+•	Limited time to book before "session timeout."
+•	Highly protective of her expensive camera gear.
+•	Wants to avoid any "surprise" charges at the airport counter.
+Non-goals
+•	Doesn't want to join a loyalty program or hear about flight points.
+•	Doesn't want to see "Recommended Hotel" or "Car Rental" pop-ups.
+•	Wants to skip the "Insurance" pitch unless it specifically covers electronics.
+
+User Story
+As a freelance photographer traveling with valuable gear, I can select premium seating and specialized baggage options so that I can travel with peace of mind knowing my equipment is secured.
+
+Acceptance Criteria
+•	I can see a high-resolution seat map with clear icons for exit rows and storage.
+•	I can see a live "Cart" or "Summary" that updates the total price whenever I add a service.
+•	I receive a specific confirmation for "Special Handling" on my digital boarding pass or itinerary.
+•	I can see the different types of seating so I can choose the one that suits me
+
+
