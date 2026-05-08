@@ -1,4 +1,4 @@
 ## User Side
-![alt](https://cdn.discordapp.com/attachments/1473649038804123671/1481331815741526047/IMG_8645.png?ex=69febb82&is=69fd6a02&hm=a94aa925a2ec182d6afca443bf5eac03982f7d476ed62953a5e8169c6b837c5f)
+<img width="1637" height="1000" alt="Wireframe 1" src="https://github.com/user-attachments/assets/9da37221-055e-4540-9338-67007a908183" />
 ## Staff Side
-![alt](https://cdn.discordapp.com/attachments/1473649038804123671/1476987173084467410/IMG_8588.png?ex=69facabf&is=69f9793f&hm=5013090d443730a734e9610fc38dd91ba9a075750c1f1606ab04e1c60fe3d660)
+<img width="1799" height="1000" alt="Wireframe 2" src="https://github.com/user-attachments/assets/599d618c-5766-4591-ae44-5fb2a38383e6" />
