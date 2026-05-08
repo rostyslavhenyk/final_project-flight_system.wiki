@@ -1,5 +1,4 @@
 ## User Side
-![alt](https://cdn.discordapp.com/attachments/1473649038804123671/1481331815741526047/IMG_8645.png?ex=69fac702&is=69f97582&hm=39f15d8c91bb90d0e75ad32af9b2e053489eaae97589037ab1436e474cc8e137)
+![alt](https://github.com/user-attachments/assets/97071964-b82c-4e87-b2c4-637f9dc13b5d)
 ## Staff Side
 ![alt](https://github.com/user-attachments/assets/b11e041d-ae55-4901-9c64-c4c528f17dcf)
-
