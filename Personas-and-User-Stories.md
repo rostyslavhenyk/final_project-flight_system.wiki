@@ -189,47 +189,47 @@ Acceptance Criteria 2
 * Given I view a ticket, I can see its current status and update it
 
 
-### Persona: Amir Hassan
-## Context & Role
+### **Persona: Amir Hassan**
 
-* 21 year old university student originally from abroad, studying in the UK
-* Travels home two or three times a year during holidays
-* Does most things on his phone and is comfortable using apps and websites
-* Books flights on a budget and looks for the cheapest available options
+## **Context & Role**
+- 21 year old university student originally from abroad, studying in the UK
+- Travels home two or three times a year during holidays
+- Books flights regularly and is comfortable using websites and apps
+- Tends to book last minute and needs things to be quick and simple
 
-## Pain Points
+## **Pain Points**
+- Has had his flight cancelled before and had no easy way to request a refund, ended up losing money because he did not know the process
+- Gets frustrated when airline websites are slow or crash during payment, has missed deals because of this before
+- Has forgotten his password before and had to create a new account because resetting it was too complicated
+- Gets confused by airline websites that have too many steps or hidden fees
 
-* Finds airline websites hard to navigate especially on mobile
-* Gets surprised by fees that only appear at the final checkout stage
-* Has had issues in the past forgetting his password with no easy way to reset it
-* Finds it frustrating when there is no quick way to get help without waiting on hold
+## **Goals & Success**
+- Wants to be able to sort out any issues himself without having to call anyone, especially when he is between lectures
+- Hopes to find a straightforward way to get a refund after a bad experience with a previous airline
+- Reset his password easily if he forgets it
+- Get quick answers to common questions without having to call anyone
 
-## Goals & Success
+## **Constraints & Non Goals**
+- On a student budget so price matters
+- Uses his phone more than a laptop
+- Does not want to have to call anyone if he can avoid it
+- Not interested in premium upgrades or loyalty points
 
-* Create an account and sign in easily
-* Reset his password using his email if he forgets it
-* Get quick answers to common questions through a live chat
-* Submit a refund request if something goes wrong and receive confirmation it was received
+**User Story 1**
 
-## Constraints & Non Goals
+As a student traveller I want to be able to reset my password using my email so I can get back into my account without having to contact support.
 
-* On a student budget so price matters
-* Uses his phone more than a laptop
-* Does not want to call anyone if he can avoid it
-* Not interested in premium upgrades or business class
+## **Acceptance Criteria 1**
+- Given I have forgotten my password, when I enter my email on the forgot password page I receive a 6 digit code by email
+- Given I enter the correct code, when I set a new password I can log in successfully with it
+- Given I enter the wrong code, I see an error message telling me the code is invalid or expired
 
-## User Story 1
-As a student traveller I want to be able to reset my password using my email so I can get back into my account without contacting support.
-Acceptance Criteria 1
+## **User Story 2**
 
-* Given I have forgotten my password, when I enter my email on the forgot password page I receive a 6 digit code
-* Given I enter the correct code, when I set a new password I can log in with it
-* Given I enter the wrong code, I see an error message telling me the code is invalid
+As a student traveller I want to be able to submit a refund request online and get a confirmation so I know it has been received without having to call the airline.
 
-## User Story 2
-As a student traveller I want to get quick answers to common questions through a live chat so I do not have to wait on hold or send an email.
-Acceptance Criteria 2
-
-* Given I am on the help page, when I open the live chat and type a question about baggage or refunds I get a relevant reply straight away
-* Given I am logged in and send a message, when a staff member replies I can see their response the next time I open the chat
+## **Acceptance Criteria 2**
+- Given I have an issue with a flight, when I go to the help page I can find the refund request form
+- Given I fill in the refund form and submit it, I receive a confirmation email that my request has been received
+- Given I am a staff member, when a refund request is submitted I receive an email with the customer details and reason for the refund
 
