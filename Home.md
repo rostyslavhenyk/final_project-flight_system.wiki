@@ -20,6 +20,6 @@ The functional body is split into 3 chunks - The booking initial procedure, the 
 3. The promotions. We include 24 hour flight cancellation, student fare, and membership promotions and the information will be displayed separately on another page. These are areas that some users may want to know or having concerns before booking. Displaying on the homepage will make it look more fruitful, and also informative.
 
 The footer shows our commitment to you, contact us, and legal and privacy.
-Our commitment to you - it is a page showing our obligations to our customers, just like an actual flight booking website that ensures their customers that their service is reliable and safe.
-Contact us - This shortcut brings users to our help page so if they have any problems or questions they can simply click in there and ask for help anytime.
-Legal and Privacy - As every airline is bonded legally, we have to 'do so' as well. This makes sure that our services are reliable as it is binded legally.
+* Our commitment to you - it is a page showing our obligations to our customers, just like an actual flight booking website that ensures their customers that their service is reliable and safe.
+* Contact us - This shortcut brings users to our help page so if they have any problems or questions they can simply click in there and ask for help anytime.
+* Legal and Privacy - As every airline is bonded legally, we have to 'do so' as well. This makes sure that our services are reliable as it is binded legally.
