@@ -144,3 +144,92 @@ As a freelance photographer traveling with valuable gear, I can select premium s
 • I can see the different types of seating so I can choose the one that suits me
 
 
+
+Persona: Sarah Mitchell
+Context & Role
+
+* Works as a customer support agent at Glide Airways
+* Deals with customer queries every day
+* Comfortable with technology but prefers tools that are straightforward
+* Gets busy during peak times like school holidays
+
+Pain Points
+
+* No easy way to see all customer messages in one place
+* Customers sometimes send the same message multiple times through different channels
+* Current system is slow during busy periods which adds to her workload
+* Hard to keep track of which customer issues have been resolved
+
+Goals & Success
+
+* See all incoming customer messages from one dashboard
+* Reply to customers quickly without switching between tools
+* Process refund requests without lengthy back and forth emails
+* Have a clear view of open support tickets
+
+Constraints & Non Goals
+
+* Does not set prices or make decisions about flight schedules
+* Limited authority on refunds and must follow company policy
+* Not responsible for the design or development of the system
+* Does not want to see irrelevant customer data
+
+User Story 1
+As a support agent I want to be able to see and reply to customer messages from a single dashboard so I can respond without switching between different tools.
+Acceptance Criteria 1
+
+* Given I am logged in as staff, when I go to the staff area I can see all customer messages grouped by user
+* Given I want to reply to a customer, when I submit a response the customer can see it the next time they open the chat
+
+User Story 2
+As a support agent I want to be able to see support tickets submitted by customers so I can follow up on their issues.
+Acceptance Criteria 2
+
+* Given a customer submits a support request, when I log in as staff I can see the ticket with the customer's name, subject and message
+* Given I view a ticket, I can see its current status and update it
+
+
+Persona: Amir Hassan
+Context & Role
+
+* 21 year old university student originally from abroad, studying in the UK
+* Travels home two or three times a year during holidays
+* Does most things on his phone and is comfortable using apps and websites
+* Books flights on a budget and looks for the cheapest available options
+
+Pain Points
+
+* Finds airline websites hard to navigate especially on mobile
+* Gets surprised by fees that only appear at the final checkout stage
+* Has had issues in the past forgetting his password with no easy way to reset it
+* Finds it frustrating when there is no quick way to get help without waiting on hold
+
+Goals & Success
+
+* Create an account and sign in easily
+* Reset his password using his email if he forgets it
+* Get quick answers to common questions through a live chat
+* Submit a refund request if something goes wrong and receive confirmation it was received
+
+Constraints & Non Goals
+
+* On a student budget so price matters
+* Uses his phone more than a laptop
+* Does not want to call anyone if he can avoid it
+* Not interested in premium upgrades or business class
+
+User Story 1
+As a student traveller I want to be able to reset my password using my email so I can get back into my account without contacting support.
+Acceptance Criteria 1
+
+* Given I have forgotten my password, when I enter my email on the forgot password page I receive a 6 digit code
+* Given I enter the correct code, when I set a new password I can log in with it
+* Given I enter the wrong code, I see an error message telling me the code is invalid
+
+User Story 2
+As a student traveller I want to get quick answers to common questions through a live chat so I do not have to wait on hold or send an email.
+Acceptance Criteria 2
+
+* Given I am on the help page, when I open the live chat and type a question about baggage or refunds I get a relevant reply straight away
+* Given I am logged in and send a message, when a staff member replies I can see their response the next time I open the chat
+
