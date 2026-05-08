@@ -3,7 +3,7 @@ We tested the code in two ways, unit tests and manual testing. The automated tes
 
 
 ### Unit Tests
-We wrote 111 automated unit tests across several files.
+We wrote 115 automated unit tests across several files.
 
 
 ### VerificationStore
