@@ -1,4 +1,4 @@
 ## User Side
-![alt](https://github.com/user-attachments/assets/97071964-b82c-4e87-b2c4-637f9dc13b5d)
+![alt](https://cdn.discordapp.com/attachments/1473649038804123671/1476987173084467410/IMG_8588.png?ex=69febf3f&is=69fd6dbf&hm=7a82a61e66f8ce450823d479ca495af5bc11c62c14781a1414d4187b212de9ec)
 ## Staff Side
 ![alt](https://cdn.discordapp.com/attachments/1473649038804123671/1476987173084467410/IMG_8588.png?ex=69facabf&is=69f9793f&hm=5013090d443730a734e9610fc38dd91ba9a075750c1f1606ab04e1c60fe3d660)
