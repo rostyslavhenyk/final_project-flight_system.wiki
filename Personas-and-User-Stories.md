@@ -246,7 +246,7 @@ Pain Points
 
 ### Goals & Success
 
-## Ticket System
+# Ticket System
 The ticket system would eliminate many unnecessary phone calls that go through every day to the staff. Wilfred believes it would also make the workflow more “in order”.
 
 Success Criteria:
@@ -254,7 +254,7 @@ Success Criteria:
 - Be able to receive tasks as “tickets” in a separate section from customers, as the issues that occur to them.
 - Be able to edit tasks if there is an issue with them.
 
-## Accessing the Booking Information System
+# Accessing the Booking Information System
 It would be ideal for Wilfred to be able to quickly find the customer on the system and have access to their booking details when they need to amend something or help them with it.
 
 Success Criteria:
@@ -265,16 +265,17 @@ Success Criteria:
 
 ### Constraints & Non-Goals
 
-## Constraints
+# Constraints
 * He is new to the team, so the coworkers might not be as close with him as with each other.
 * His shifts barely overlap with his coworkers', so he would want a better way to assign tasks to them.
 
-## Non-goals
+# Non-goals
 * Would like to gain more trust in his coworkers, as he is their manager.
 
 ### User Stories and Acceptance Criteria
 
-## Creating and Managing Tickets
+# Creating and Managing Tickets
+
 As a staff member, I would like to create and manage tickets so that customer and internal issues can be organised more efficiently.
 
 Acceptance Criteria:
@@ -285,7 +286,8 @@ Acceptance Criteria:
 - Given that I finish creating the ticket, when I click submit, the ticket should appear in the ticket list.
 - Given that I leave required fields empty, the system should prevent submission and highlight the missing fields.
 
-##Accessing Customer Booking Information
+# Accessing Customer Booking Information
+
 As a staff member, I would like to quickly access customer booking information, so I can help customers with their flights and bookings.
 
 Acceptance Criteria:
@@ -297,18 +299,18 @@ Acceptance Criteria:
 
 ## Persona: Janette
 
-###Context & Role
+### Context & Role
 
 Janette is a 35-year-old who enjoys travelling around the world. She decided to try this airline because of its comfort and attractive offers.
 
-###Pain Points
+### Pain Points
 * It takes a long time to find flights when she does not know where each airport flies to.
 * She often needs to book extra luggage, as she tries to do bigger trips as well as short ones.
 * Due to how much she travels, she often forgets where she has already been.
 
-###Goals & Success
+### Goals & Success
 
-##Flight Search
+# Flight Search
 Since Janette likes to travel to new places, she wants to see where she can fly with the new airline from her nearest airport.
 
 Success Criteria:
@@ -316,31 +318,31 @@ Success Criteria:
 - Be able to see a list of airports she can fly to.
 - Be able to filter out flights with changes.
 
-##Flights History
+# Flights History
 It would be convenient for Janette to see where she has already booked a trip to, since she does not necessarily want to repeat the same trip.
 
 Success Criteria:
 - Once logged in, have a tab somewhere where she can see the previously booked flights.
 - Be able to see information about those flights, such as date, amount paid, and airports.
 
-##Booking Extras
+# Booking Extras
 It would be ideal to be able to comfortably book extras, such as luggage, fast-track, etc.
 
 Success Criteria:
 - During booking a flight, be able to select additional items, such as extra luggage, fast-track, possibly shuttle buses, or seats.
 - On the page of the booking, be able to add those extras as well.
 
-###Constraints & Non-Goals
+### Constraints & Non-Goals
 
-##Constraints
+# Constraints
 * She often leaves herself less time than ideal to travel to the airport, so fast-track booking would be desirable.
 
-##Non-goals
+# Non-goals
 * Does not mind seeing any flight deals, but does not want them “in the face” either.
 
-###User Stories and Acceptance Criteria
+### User Stories and Acceptance Criteria
 
-##Selecting The Flight
+# Selecting The Flight
 As a customer, I would like to be able to select the journey’s start and destination and be given a list of airports, so I can see what options I can choose from.
 
 Acceptance Criteria:
@@ -348,7 +350,7 @@ Acceptance Criteria:
 - Given that I want to select where I fly to, I get a dropdown list of the flights departing from the airport I selected as ‘flying from’, and a choice to type an option in, so I know where I can travel for my next trip.
 - Given that I click the dates button, I get a calendar window, where I can select the dates I would like to fly on, so I can see what times work out the best for me, without the need to open my own calendar.
 
-##Filter Search
+# Filter Search
 As a customer, I would like to be able to filter out specific flights due to their price, or if they have changes somewhere, so I can find more convenient flights for myself.
 
 Acceptance Criteria:
@@ -357,16 +359,16 @@ Acceptance Criteria:
 - Given that I change a filter, the flight results should update to match the selected filters.
 - Given that no flights match the selected filters, I should be shown a clear message saying that no flights were found.
 
-## Adding Extras While Booking
+# Adding Extras While Booking
 As a customer, I would like to add extras while booking my flight, so I can customise my journey before paying. 
 
 Acceptance Criteria:
 - Given that I am booking a flight, when I reach the extras section, I should be able to select additional luggage.
 - Given that I am booking a flight, I should be able to select extras such as fast-track, seats, or shuttle buses if they are available.
 - Given that I add an extra, the total price of the booking should update to include the cost of that extra.
-- Given that I remove an extra, the total price should update again.
+- Given that I removed an extra, the total price should update again.
 - Given that I complete the booking, the selected extras should be displayed within my booking.
-## See Currently And Previously Booked Flights
+# See Currently And Previously Booked Flights
 As a customer, I would like to view my current and previous bookings, so I can keep track of where I am going and where I have already been. 
 
 Acceptance Criteria:
