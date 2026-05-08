@@ -5,7 +5,8 @@ The homepage is split into several parts - the header, the functional body, and 
 The header shows our airline logo, a shortcut to membership page and the help page, which are the two main functions the user may be interested, and then the sign up or log in shortcuts for user to login directly to their account. When the user is logged in, they can access "My Account" to see their personal details and manage their bookings.
 
 The functional body is split into 3 chunks - The booking initial procedure, the offers, and the promotions.
-1. The initial procedure. There are 4 core functions of our website: Book a Trip, Manage Booking, Check In (feature still under development), and Check Flight Status.
+## 1. The initial procedure. 
+There are 4 core functions of our website: Book a Trip, Manage Booking, Check In (feature still under development), and Check Flight Status.
 
 * Book a Trip - Enter a departing and arriving airport and a checklist will show below based on the prefix the user typed. Then choose whether the trip is one way or return. After that pick the cabin class (economy and business, business unavailable for short-haul flights) and the number of passengers (a maximum of 9 passengers in 1 booking). And lastly, pick a departing date and a returning date (if necessary). The search flights button detects whether all information the user inputted are accurate and not missing, then proceeds to step 1 - choose flights.
 
