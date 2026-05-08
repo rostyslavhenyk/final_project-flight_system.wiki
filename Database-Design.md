@@ -1,1 +1,1 @@
-![alt](https://cdn.discordapp.com/attachments/1473648251176751153/1502190233377312799/image.png?ex=69fecf2c&is=69fd7dac&hm=6bd0dc4698ebf1f7c653942975623a2bbb83e657262f5964424f111db31f8c3c)
+<img width="1033" height="788" alt="Database Design" src="https://github.com/user-attachments/assets/873e0c76-d3a6-4e2e-b287-aadfa4829143" />
